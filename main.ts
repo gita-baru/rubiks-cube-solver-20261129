@@ -13,7 +13,7 @@ const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // Deterministic work budget per cube, in search nodes. Calibrated so the whole set of ten,
 // table construction included, finishes well inside the 60-second wall on one CPU.
-const PER_CUBE_BUDGET = 6000000;
+const PER_CUBE_BUDGET = 10000000;
 
 initTables();
 for (const id of readdirSync(I).sort()) {
